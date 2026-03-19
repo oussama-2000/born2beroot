@@ -1,3 +1,6 @@
+<img src="https://media.licdn.com/dms/image/v2/D4D2DAQEGm5Br3C9Zsg/profile-treasury-image-shrink_160_160/B4DZrMmgNvGsAk-/0/1764369237339?e=1774537200&v=beta&t=g1djodUv669C-Oh2T9eKZKdf5KQd6ipQpdeWPPHZH8M" width="100%" />
+
+
 # Born2beroot – Complete Concepts Summary
 
 This document summarizes all major concepts required for the **Born2beroot** project. It also includes your **monitoring.sh** script at the end.
